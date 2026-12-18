@@ -1,16 +1,80 @@
-# React + Vite
+# Frontend Development with React – Practical Assignments
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+| **Name** | Hemanta Mukherjee | **Roll No.** | 130410625012 |
+|---|---|---|---|
+| **Enrolment No.** | N0309 | **Semester** | B.Tech (3rd Semester) |
 
-Currently, two official plugins are available:
+## Quick Navigation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Practical 01](#practical-01) | [Practical 02](#practical-02) | [Practical 03](#practical-03)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Table of Contents
 
-## Expanding the ESLint configuration
+| Practical | Title | Topic / Description | Source File(s) |
+|---|---|---|---|
+| [01](#practical-01) | Interactive Student Profile Dashboard | Student profile dashboard using React components, props, state and event handling. | [Practical1.jsx](./src/Practical%201/Practical1.jsx), [Practical1.css](./src/Practical%201/Practical1.css) |
+| [02](#practical-02) | Student Task Management System | Task management application using React Hooks, Context API, routing and CRUD operations. | [Practical2.jsx](./src/Practical%202/Practical2.jsx), [Practical2.css](./src/Practical%202/Practical2.css) |
+| [03](#practical-03) | Product Management Dashboard | Product management dashboard using REST API integration, Fetch API, CRUD operations and Local Storage. | [Practical3.jsx](./src/Practical%203/Practical3.jsx), [Practical3.css](./src/Practical%203/Practical3.css) |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Practical 01 – Interactive Student Profile Dashboard
+
+**Description:** Development of an interactive student profile dashboard using React functional components, props, state management and event handling.
+
+**Files:**
+- [Source Code – Practical1.jsx](./src/Practical%201/Practical1.jsx)
+- [Styling – Practical1.css](./src/Practical%201/Practical1.css)
+- [Documentation – README.md](./src/Practical%201/README.md)
+- [Output Screenshot – out.png](./src/Practical%201/out.png)
+
+---
+
+## Practical 02 – Student Task Management System
+
+**Description:** Development of a task management system using React Context API, Hooks, React Router and CRUD functionality.
+
+**Files:**
+- [Source Code – Practical2.jsx](./src/Practical%202/Practical2.jsx)
+- [Styling – Practical2.css](./src/Practical%202/Practical2.css)
+- [Documentation – README.md](./src/Practical%202/README.md)
+- [Output Screenshot – out.png](./src/Practical%202/out.png)
+
+---
+
+## Practical 03 – Product Management Dashboard
+
+**Description:** Development of a product management dashboard using REST API integration, Fetch API, React Hooks, CRUD operations and browser Local Storage.
+
+**Files:**
+- [Source Code – Practical3.jsx](./src/Practical%203/Practical3.jsx)
+- [Styling – Practical3.css](./src/Practical%203/Practical3.css)
+- [Documentation – README.md](./src/Practical%203/README.md)
+- [Output Screenshot – out.png](./src/Practical%203/out.png)
+
+---
+
+## Technologies Used
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Hooks
+- React Context API
+- React Router DOM
+- Fetch API
+- REST API Integration
+- Browser Local Storage
+- Vite
+- Git and GitHub
+
+---
+
+**Academic Submission:** Frontend Development with React  
+**University:** ITM University  
+**Programme:** B.Tech – Computer Science & Engineering
+
+**© 2026 Hemanta Mukherjee**
